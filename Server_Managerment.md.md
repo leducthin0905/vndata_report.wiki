@@ -12,6 +12,7 @@ Các thao tác có thể làm sau khi tạo ra máy chủ mới: ở mục “Ac
 ![image](https://github.com/leducthin0905/vndata_report/assets/79565945/af85152b-56b4-489d-acdc-20a4b01c5000)
 
 Bước 1: Power: chọn “Detail”-> “Power” -> “TURN OFF”, “POWER CYCLE”, “REBOOT SERVER”. Ta có thể tắt máy chủ trực tiếp (turn off server), khởi động lại nguồn điện (power cycle), khởi động lại server (reboot server).
+
 ![image](https://github.com/leducthin0905/vndata_report/assets/79565945/413a5cdb-6b0a-4b16-b6ae-c72cc37545d1)
 
 Bước 2: Monitoring: chọn “Detail”-> “Monitoring”. Ở đây có thể giám sát các thông số của CPU, memory, lưu lượng băng thông vào ra, số lượng gói tin vào ra, DISK(tốc độ ổ cứng) và IOPS.
@@ -20,9 +21,12 @@ Bước 3: Reset Password: chọn “Detail” -> “Reset Password” nhấn �
 ![image](https://github.com/leducthin0905/vndata_report/assets/79565945/30ff5297-ae58-4616-aafb-4005815e7483)
 
 Bước 4: Resize: chọn “Detail” -> “Resize”-> thay đổi số vCPUs và RAM-> “RESIZE”
+
 ![image](https://github.com/leducthin0905/vndata_report/assets/79565945/0cd0ba61-641f-4c5e-a5c3-398f161c0657)
 
 nhập “CONFIRM” và chọn “OK”
+
+![image](https://github.com/leducthin0905/vndata_report/assets/79565945/86fa2609-de9a-4c00-b767-cc92195a57da)
 
 Bước 5: History: chọn “Detail” -> “History” lịch sử server.
 
