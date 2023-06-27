@@ -1,7 +1,7 @@
 # [Dashboard](dashboard.md)
-# [Server Managerment](Server_Managerment.md)
+# [Server Managerment](Server_Managerment)
 
-# [Network Managerment](Network_Managerment.md)
+# [Network Managerment](Network_Managerment)
 
 # [Keypair Managerment](Keypair_Managerment)
 # [Volume Managerment](Volume_Managerment)
