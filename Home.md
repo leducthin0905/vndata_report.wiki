@@ -1,12 +1,12 @@
 # [Dashboard](dashboard.md)
-# [Server Managerment](Server Managerment.md)
+# [Server Managerment](Server_Managerment.md)
 
-# [Network Managerment](Network Managerment.md)
+# [Network Managerment](Network_Managerment.md)
 
-# [Keypair Managerment](Keypair Managerment)
-# [Volume Managerment](Volume Managerment)
+# [Keypair Managerment](Keypair_Managerment)
+# [Volume Managerment](Volume_Managerment)
 
-# [User Managerment](User Managerment)
+# [User Managerment](User_Managerment)
 
 # [Advanced](Advanced)
 
