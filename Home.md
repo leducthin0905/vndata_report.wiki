@@ -1,18 +1,13 @@
 # [Dashboard](dashboard.md)
-# Server Managerment
-## Server
-# Network Managerment
-## Network
-## Mapping IPs
-## Firewalls
-## Elastic IPs
-# Keypair Managerment
-# Volume Managerment
-## Volumes
-## Snapshots
-# User Managerment
-## Users
-## Roles
-# Advanced
-## Router
-# Monitoring
+# [Server Managerment](Server Managerment)
+
+# [Network Managerment](Network Managerment)
+
+# [Keypair Managerment](Keypair Managerment)
+# [Volume Managerment](Volume Managerment)
+
+# [User Managerment](User Managerment)
+
+# [Advanced](Advanced)
+
+# [Monitoring](Monitoring)
