@@ -1,4 +1,4 @@
-# [Dashboard](https://github.com/leducthin0905/vndata_report/issues/2#issue-1776075634)
+# [Dashboard](dashboard.md)
 # Server Managerment
 ## Server
 # Network Managerment
