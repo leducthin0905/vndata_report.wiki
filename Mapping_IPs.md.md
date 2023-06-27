@@ -26,3 +26,22 @@ bật lên để thay đổi các chính sách về bảo mật cổng.
 3. Delete: Nếu không sử dụng IP đó nữa ta có thể xóa bằng cách chọn "Action" -> "Delete" -> "OK"
 
 ![image](https://github.com/leducthin0905/vndata_report/assets/79565945/5c746573-2a3d-4216-8915-c0aef59f0bd2)
+
+# Sau khi tạo xong: ta có thể gán IP Private/ Public đó cho máy mình muốn
+## Gán IP Private
+
+![image](https://github.com/leducthin0905/vndata_report/assets/79565945/ee1302b1-936b-41f0-9800-369f02dbb076)
+1. Chọn Server
+2. Ở máy muốn thay đổi địa chỉ IP Private chọn "Actions" 
+3. Sau đó chọn "Attach Interface" 
+4. Chọn "VXLAN". Nếu chưa tạo thêm IP Private thì không thể chọn VXLAN. 
+5. Chọn interface 
+6. Sau khi hoàn thành các bước, cuối cùng chọn "Attach" để gán 
+
+## Gán IP Public 
+1. Chọn Server
+2. Ở máy muốn thay đổi địa chỉ IP Private chọn "Actions" 
+3. Sau đó chọn "Attach Interface" 
+4. Chọn "Public". Nếu chưa tạo thêm IP Public thì không thể chọn 
+5. Chọn interface 
+6. Sau khi hoàn thành các bước, cuối cùng chọn "Attach" để gán 
