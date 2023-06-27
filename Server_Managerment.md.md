@@ -18,6 +18,7 @@ Bước 1: Power: chọn “Detail”-> “Power” -> “TURN OFF”, “POWER 
 Bước 2: Monitoring: chọn “Detail”-> “Monitoring”. Ở đây có thể giám sát các thông số của CPU, memory, lưu lượng băng thông vào ra, số lượng gói tin vào ra, DISK(tốc độ ổ cứng) và IOPS.
 
 Bước 3: Reset Password: chọn “Detail” -> “Reset Password” nhấn “Reset” thì máy sẽ shutdown và thiết lập mật khẩu mới (mật khẩu mới này được gửi vào mail).
+
 ![image](https://github.com/leducthin0905/vndata_report/assets/79565945/30ff5297-ae58-4616-aafb-4005815e7483)
 
 Bước 4: Resize: chọn “Detail” -> “Resize”-> thay đổi số vCPUs và RAM-> “RESIZE”
