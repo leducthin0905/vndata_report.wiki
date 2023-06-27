@@ -1,5 +1,5 @@
 # [Dashboard](dashboard.md)
-# [Server Managerment](Server_Managerment)
+# [Server Managerment](Server_Managerment.md)
 
 # [Network Managerment](Network_Managerment)
 
