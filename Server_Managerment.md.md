@@ -33,16 +33,25 @@ Bước 5: History: chọn “Detail” -> “History” lịch sử server.
 
 Bước 6: Change IP: chọn “Detail” -> “Change IP”-> “Update” -> nhập IP mới và chọn “Update” để thay đổi IP của server.
 
+![image](https://github.com/leducthin0905/vndata_report/assets/79565945/39cabd6b-d8fc-4bbe-a2b2-5c2a636e671a)
+
 Bước 7: Destroy: chọn “Detail” -> “Detroy” -> nhập “CONFIRM” -> “OK”. xóa bỏ máy server
+
+![image](https://github.com/leducthin0905/vndata_report/assets/79565945/1b9c7be1-474f-4a71-921b-177fdd99d973)
 
 Bước 8: Firewalls: chọn “Detail” -> “Firewalls” -> set các tệp firewall cần thiết cho máy server.
 
+Ở bước này thì chúng ta sẽ đề cập sau đến phần cài rule cho firewall và cài đặt nó cho máy như thế nào
+
 ## Action: ta có thể đổi tên, thêm bớt dung lượng ổ cứng, thêm bớt địa chỉ IP interface, hoặc điều khiển máy bằng console.
+
+![image](https://github.com/leducthin0905/vndata_report/assets/79565945/7eabcd33-fdb5-4a46-8baf-b15b40696913)
+
 Bước 1: Đổi tên Server: chọn “Action” -> “Update Name”-> đổi thành tên muốn đổi và nhấn “Update”.
 
 Bước 2: Attach/ Detach volume: nếu máy chủ được thêm và xóa bằng cách này có thể tùy biến theo ý muốn được. Chọn “Actions”-> “Attach Volume” để mở rộng hoặc “Detach Volume” để rút bớt dung lượng phân vùng -> chọn phân vùng muốn thêm hoặc rút bớt đórồichọn “Attach” hoặc “Detach”.
 
 Bước 3: Attach/ Detach Interface: nếu máy chủ được thêm và xóa các lớp mạng bằng cách này, ta có thể thay đổi IP theo nhu cầu. Chọn “Actions”-> “Attach Interface” để gán thêm hoặc “Detach Interface” để xóa IP -> chọn interface muốn thêm hoặc xóa -> chọn “Attach”hoặc ”Detach”.
 
-Bước 4: Thao tác bằng console: chọn “Actions”-> “Console”-> một trang mới xuất hiện là máy chủ của bạn đã tạo. Đăng nhập bằng tài khoản được gửi về qua mail đăng kí tài khoản.
+Bước 4: Thao tác bằng console: chọn “Actions”-> “Console”-> một trang mới xuất hiện là máy chủ của bạn đã tạo. Đăng nhập bằng tài khoản được gửi về qua mail đăng kí tài khoản. Sau đó ta có thể điều khiển máy đã cài đặt bằng chế độ đồ họa GUI
 
