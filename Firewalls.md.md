@@ -51,8 +51,7 @@ Nếu không sử dụng nữa thì chọn "Delete"
 
 sau đó chọn "OK"
 
-# Thêm Firewall vào Server
-
+# Gán rules vào Server
 ![image](https://github.com/leducthin0905/vndata_report/assets/79565945/62117796-e2bb-49f2-b142-a7ce8fe7e768)
 
 1. chọn Server
@@ -64,4 +63,4 @@ sau đó chọn "OK"
 2. Chọn firewall phù hợp cho máy -> chọn "Associate"
 3. Cuối cùng chọn "Update"
 
-
+## test
